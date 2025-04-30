@@ -1,1 +1,1 @@
-[[Initialization]]
+[[Initial Setup|Initialization]]
