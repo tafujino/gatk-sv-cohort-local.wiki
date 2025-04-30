@@ -64,4 +64,4 @@ Build Apptainer images from Docker image paths described in `workspace/data/dock
 $ cat workspace/data/dockers.json | jq 'to_entries | map(select(.key != "name" and .key != "melt_docker")) | .[].value' | xargs -I{} apptainer exec docker://{} echo 'pulled {}'
 ```
 
-Here, MELT image are excluded from the build target (because it not required from the current version of GATK-SV and not downloadable due to the permission).
+Here, MELT image is excluded from the build target (because it not required from the current version of GATK-SV and not downloadable due to the permission).
