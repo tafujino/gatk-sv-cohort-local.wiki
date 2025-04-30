@@ -56,7 +56,7 @@ These TSV and JSON files are compatible with the file format used in Terra platf
 
 # Caching Apptainer Images
 
-We suppose you to use Apptainer as a container platform. It is highly recommended that you build and store the Apptainer images before starting the GATK-SV workflows (Although Apptainer automatically tries to build the images inside a workflow, it may fail if the memory allocated to the backend job is not sufficient).
+We suppose you to use Apptainer as a container platform. It is highly recommended that you build and store the Apptainer images before starting the GATK-SV workflows (Although Apptainer automatically tries to build the images during a workflow run, it may fail if the memory allocated to the backend job is not sufficient).
 
 Build Apptainer images from Docker image paths described in `workspace/data/dockers.json`.
 
