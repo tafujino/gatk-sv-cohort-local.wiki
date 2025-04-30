@@ -23,7 +23,7 @@ Install Bundler if you have not already installed it.
 $ gem install bundler
 ```
 
-Install the Ruby gems.
+Install the Ruby gems inside `gatk-sv-cohort-local` directory.
 
 
 ```
@@ -37,7 +37,7 @@ Download the resource files (such as a reference) from Google Cloud Storage.
 The download destination can be any directory. For example, if you want to download the resources to `resource` directory, run the following.
 
 ```
-bundle exec ruby script/prepare_resources.rb resources
+$ bundle exec ruby script/prepare_resources.rb resources
 ```
 
 (During the downloading process, you will encounter several error messages. This is an expected behaviour and basically you do not care about them.)
@@ -58,10 +58,10 @@ These TSV and JSON files are compatible with the file format used in Terra platf
 
 We suppose you to use Apptainer as a container platform. It is highly recommended that you build and store the Apptainer image before starting the GATK-SV workflows (Although Apptainer automatically tries to build the images inside a workflow, it may fail if the memory allocated to the backend job is not sufficient).
 
-Build the Apptainer images from Docker image path described in `workspace/data/dockers.json`.
+Build Apptainer images from Docker image paths described in `workspace/data/dockers.json`.
 
 ```
 $ cat workspace/data/dockers.json | jq 'to_entries | map(select(.key != "name" and .key != "melt_docker")) | .[].value' | xargs -I{} apptainer exec docker://{} echo 'pulled {}'
 ```
 
-Here, MELT image are excluded from the build target (because it not required from the current version and GATK-SV andnot downloadable due to the permission).
+Here, MELT image are excluded from the build target (because it not required from the current version of GATK-SV and not downloadable due to the permission).
