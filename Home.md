@@ -6,4 +6,4 @@ This repository `gatk-sv-cohort-local` provides utility tools for running cohort
 
 ## Table of Conents
 
-[Initial setup](Initialization)
+[Initial setup](Initial Setup)

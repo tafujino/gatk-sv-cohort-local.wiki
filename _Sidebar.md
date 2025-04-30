@@ -1,2 +1,2 @@
 * [[Home]]
-* [[Initial Setup|Initialization]]
+* [[Initial Setup]]
