@@ -1,6 +1,6 @@
 # Cloning the repository
 
-Clone this repository.
+First, clone this repository.
 
 ```
 $ git clone <THIS REPOSITORY>
@@ -23,7 +23,7 @@ Install Bundler if you have not already installed it.
 $ gem install bundler
 ```
 
-Install the Ruby gems inside `gatk-sv-cohort-local` directory.
+Move to `gatk-sv-cohort-local` directory and install the Ruby gems.
 
 
 ```
@@ -40,7 +40,7 @@ The download destination can be any directory. For example, if you want to downl
 $ bundle exec ruby script/prepare_resources.rb resources
 ```
 
-(During the downloading process, you will encounter several error messages. This is an expected behaviour and basically you do not need to care about them.)
+(During the downloading process, you will encounter several error messages from gcloud CLI. This is an expected behaviour and basically you do not need to care about them.)
 
 Aftr running the script, `workspace/data/workspace.tsv` and `workspace/data/dockers.json` are generated in addition to the resouce files. The former is a table describing data used in the workflow. The latter contains Docker image paths.
 
