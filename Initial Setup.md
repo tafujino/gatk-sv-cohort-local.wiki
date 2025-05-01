@@ -15,7 +15,7 @@ $ git submodule update --init
 
 # Installing Ruby Gems using Bundler
 
-Because the utility tools are written in Ruby, you need to install the Ruby gems used in the tools.
+The utility tools are written in Ruby, and you need to install the Ruby gems used in the tools.
 
 Install Bundler if you have not already installed it.
 
@@ -42,9 +42,9 @@ $ bundle exec ruby script/prepare_resources.rb resources
 
 (During the downloading process, you will encounter several error messages from gcloud CLI. This is an expected behaviour and basically you do not need to care about them.)
 
-Aftr running the script, `workspace/data/workspace.tsv` and `workspace/data/dockers.json` are generated in addition to the resouce files. The former is a table describing data used in the workflow. The latter contains Docker image paths.
+After running the script, `workspace/data/workspace.tsv` and `workspace/data/dockers.json` are generated in addition to the resouce files. The former is a table describing data used in the workflow. The latter contains Docker image paths.
 
-Under `workflow_configurations` directory, JSON files that define the inputs/outputs of WDL scripts are created.
+Also, JSON files that define the inputs/outputs of WDL scripts are created under `workflow_configurations` directory.
 
 These TSV and JSON files are compatible with the file format used in Terra platform.
 
