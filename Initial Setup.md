@@ -44,7 +44,7 @@ $ bundle exec ruby script/prepare_resources.rb resources
 
 After running the script, `workspace/data/workspace.tsv` and `workspace/data/dockers.json` are generated in addition to the resouce files. The former is a table describing data used in the workflow. The latter contains Docker image paths.
 
-Also, JSON files that define the inputs/outputs of WDL scripts are created under `workflow_configurations` directory.
+Additionally, JSON files that define the inputs/outputs of WDL scripts are created under `workflow_configurations` directory.
 
 These TSV and JSON files are compatible with the file format used in Terra platform.
 
