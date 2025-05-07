@@ -22,9 +22,13 @@ $ ./mysql_start.sh
 
 This script keeps running in the foreground. In a real situation, it is recommended to run it under the control of job scheduler (for example, by using `sbatch` in Slurm).
 
-To finish the MySQL server, stop the above script first. The Apptainer instance is still running in the background and you can terminate this by the following.
+To finish the MySQL, stop the above script first. The Apptainer instance is still running in the background and you can terminate this by the following.
 
 
 ```
 $ ./mysql_stop.sh
 ```
+
+## Dependency
+
+* Java (tested with openjdk 22.0.1-internal 2024-04-16)
