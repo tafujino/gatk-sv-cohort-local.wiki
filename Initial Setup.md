@@ -1,4 +1,4 @@
-# Cloning the repository
+# Cloning the Repository
 
 First, clone this repository.
 
