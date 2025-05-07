@@ -13,9 +13,60 @@ During running the workflows, the tables are updated and the results are added a
 We need to describe two columns in `sample.tsv` like the following. The first line is the header.
 
 ```sample.tsv
-entity:sample_id	bam_or_cram_file
-HG00096		HG00096.cram
-HG00129		HG00129.cram
+entity:sample_id  bam_or_cram_file
+HG00096           HG00096.cram
+HG00129           HG00129.cram
+.
+.
+.
+```
+
+## sample_set
+
+The sample set IDs are described in `sample_set_entity.tsv`.
+
+```sample_set_entity.tsv
+entity:sample_set_id
+all_but_hg00096
+all_samples
+.
+.
+.
+```
+
+The correspondences between sample_set and its samples are described in `sample_set_membership.tsv`.
+
+```sample_set_membership.tsv
+membership:sample_set_id  sample
+all_but_hg00096           HG00129
+all_but_hg00096           HG00140
+.
+.
+.
+all_samples               HG00096
+all_samples               NA18956
+.
+.
+.
+```
+
+## sample_set_set
+
+In a similar fashion, sample set set IDs are described in `sample_set_set_entity.tsv`.
+
+```
+entity:sample_set_set_id
+all_batches
+.
+.
+.
+```
+
+The correspondences between sample_set_set and its sample_sets are described in `sample_set_set_membership.tsv`.
+
+```
+membership:sample_set_set_id  sample_set
+all_batches                   all_samples
 .
 .
 .
