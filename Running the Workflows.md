@@ -65,7 +65,7 @@ GatherSampleEvidence	sample	HG00457	f6c48d28-3587-40c7-95ed-a0323193b625	Running
 
 The columns are the workflow ID, the unit of calculation, the calculation target ID, and workflow UUID assigned by Cromwell, from left to right.
 
-Sometimes, the same workflow for the same target is submitted more than once (for example, to retry failed calculations). In such a case the result from the last submission is employed in the subsequent workflows and only the last submission is shown in the output of this script.
+Sometimes, the same workflow for the same target is submitted more than once (for example, to retry failed calculations). In such a case, the result from the last submission is employed in the subsequent workflows and only the last submission is shown in the output of this script.
 
 After a workflow finishes, the result is written to the TSV files under `workspace/data` by running the following script.
 
@@ -73,9 +73,9 @@ After a workflow finishes, the result is written to the TSV files under `workspa
 $ bundle exec ruby script/update_data.rb
 ```
 
-Because workflows from 01 to 20 have dependencies, we need to reflect the previous results to the data files before running the workflows of the next step. In fact, `script/submit_workflow.rb` automatically updates the previous results to the data files. Therefore, you do not basically run `script/update_data.rb` manually except for the final step. After running the final `20-AnnotateVcf`, there is no subsequent workflow and you need to manually update the data files by running `script/update_data.rb`.
+Because workflows from 01 to 20 have dependencies, we need to reflect the previous results to the data files before running the workflows of the next step. In fact, `script/submit_workflow.rb` automatically updates the previous results to the data files. Therefore, you do not basically need to run `script/update_data.rb` manually except for the final step. After running the final `20-AnnotateVcf`, there is no subsequent workflow and you need to manually update the data files by running `script/update_data.rb`.
 
 
 ## Dependency
 
-* ruby (tested with 3.3.4)
+* Ruby (tested with 3.3.4)
