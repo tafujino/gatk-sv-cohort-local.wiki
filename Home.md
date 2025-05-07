@@ -10,3 +10,4 @@ This repository `gatk-sv-cohort-local` provides utility tools for running cohort
 * [[Running MySQL Server]]
 * [[Running Cromwell Server]]
 * [[Describing Data]]
+* [[Running the Workflows]]

@@ -3,3 +3,4 @@
 * [[Running MySQL Server]]
 * [[Running Cromwell Server]]
 * [[Describing Data]]
+* [[Running the Workflows]]
