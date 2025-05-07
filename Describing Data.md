@@ -10,7 +10,7 @@ During the workflow run, the tables are updated and the results are added as new
 
 ## sample
 
-We need to describe two columns, sample ID and BAM/CRAM path, in `sample.tsv` like the following. The first line is the header.
+We need to describe two columns, sample ID and BAM/CRAM path, in `sample.tsv` like the following. The first line is the header (do not modify it).
 
 ```sample.tsv
 entity:sample_id  bam_or_cram_file
