@@ -42,7 +42,7 @@ $ bundle exec ruby script/prepare_resources.rb resources
 
 (During the downloading process, you will encounter several error messages from gcloud CLI. This is an expected behaviour and basically you do not need to care about them.)
 
-After running the script, `workspace/data/workspace.tsv` and `workspace/data/dockers.json` are generated in addition to the resouce files. The former is a table describing data used in the workflow. The latter contains Docker image paths.
+After running the script, `workspace/data/workspace.tsv` is generated in addition to the resouce files. It is a table describing data used in the workflows.
 
 Additionally, JSON files that define the inputs/outputs of WDL scripts are created under `workflow_configurations` directory.
 
@@ -61,7 +61,7 @@ We suppose you to use Apptainer as a container platform. It is highly recommende
 Build Apptainer images from Docker image paths described in `workspace/data/dockers.json`.
 
 ```
-$ cat workspace/data/dockers.json | jq 'to_entries | map(select(.key != "name" and .key != "melt_docker")) | .[].value' | xargs -I{} apptainer exec docker://{} echo 'pulled {}'
+$ cromwell/build_apptainer_images.sh
 ```
 
 Here, MELT image is excluded from the build target (because it is not required from the current version of GATK-SV and not downloadable due to the permission).
