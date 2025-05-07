@@ -1,4 +1,4 @@
-Programs related to Cromwell server are placed under `cromwell` directory.
+Programs and settings related to Cromwell server are placed under `cromwell` directory.
 
 ```
 $ cd cromwell
@@ -14,4 +14,6 @@ $ ./run_cromwell_server.sh
 
 In a real situation, it is recommended to run this under the control of job scheduler (for example, by using `sbatch` in Slurm, adding option like `-c 16 --mem 40G`).
 
-#
+## Dependency
+
+* Java (tested with openjdk 22.0.1-internal 2024-04-16)
