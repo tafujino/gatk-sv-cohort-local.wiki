@@ -2,11 +2,11 @@ Before running the workflows, you should describe the target data in tables. The
 
 The followings are the table files needed to be described. They are hierarchically organized in three levels: sample, sample_set, and sample_set_set.
 
-* `sample.tv`
+* `sample.tsv`
 * `sample_set_entity.tsv`, `sample_set_membership.tsv`
 * `sample_set_set_entity.tsv`, `sample_set_set_membership.tsv`
 
-During running the workflows, the tables are updated and the results are added as new columns. In the following, we explain the columns required for the initial setup.
+During the workflow run, the tables are updated and the results are added as new columns. In the following, we explain the columns required for the initial setup.
 
 ## sample
 
