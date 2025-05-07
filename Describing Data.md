@@ -54,7 +54,7 @@ all_samples               NA18956
 
 In a similar fashion, sample set set IDs are described in `sample_set_set_entity.tsv`.
 
-```
+```sample_set_set_entity.tsv
 entity:sample_set_set_id
 all_batches
 .
@@ -64,7 +64,7 @@ all_batches
 
 The correspondences between sample_set_set and its sample_sets are described in `sample_set_set_membership.tsv`.
 
-```
+```sample_set_set_membership.tsv
 membership:sample_set_set_id  sample_set
 all_batches                   all_samples
 .
