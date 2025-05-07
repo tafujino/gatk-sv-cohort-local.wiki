@@ -72,7 +72,7 @@ GenotypeBatch         sample_set      all_samples  66baade3-43ef-4a1c-9bed-109e4
 RegenotypeCNVs        sample_set_set  all_batches  0802c0a4-54b1-4aac-b1b4-ad175bc90c81  Succeeded
 ```
 
-The columns are the workflow ID, the unit of calculation, the calculation target ID, workflow UUID assigned by Cromwell, and workflow status from left to right.
+The columns are workflow ID, the unit of calculation, the calculation target ID, workflow UUID assigned by Cromwell, and workflow status from left to right.
 
 Sometimes, the same workflow for the same target is submitted more than once (for example, to retry failed calculations). In such a case, the result from the last submission is employed in the subsequent workflows and only the last submission is shown in the output of this script.
 
