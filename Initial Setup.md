@@ -15,7 +15,7 @@ $ git submodule update --init
 
 # Installing Ruby Gems using Bundler
 
-The utility tools are written in Ruby, and you need to install the Ruby gems used in the tools.
+Because the utility tools are written in Ruby, you need to install the Ruby gems used in the tools.
 
 Install Bundler if you have not already installed it.
 
