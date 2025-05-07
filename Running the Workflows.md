@@ -52,19 +52,24 @@ The example is shown below.
 
 ```
 $ bundle exec ruby script/workflow_status.rb
-GatherSampleEvidence	sample	HG00096	e69e7c1f-3ccc-48aa-bcc9-9245fb8feae3	Running
-GatherSampleEvidence	sample	HG00129	8b4146c9-c310-4722-b2f2-dbd9a7ee16e6	Running
-GatherSampleEvidence	sample	HG00140	307810a1-2061-419f-ae91-d651c875951c	Running
-GatherSampleEvidence	sample	HG00150	e717bd86-fe45-4973-af84-5aef6edfa24f	Running
-GatherSampleEvidence	sample	HG00187	957efd44-cabe-4443-a79f-15dad005c662	Running
-GatherSampleEvidence	sample	HG00239	5b83d26f-7da3-467b-881f-95438da13673	Running
-GatherSampleEvidence	sample	HG00277	3072fa8b-f20d-4d12-9d2b-87b566cf556f	Running
-GatherSampleEvidence	sample	HG00288	cc5b46a0-15be-4d3a-9eae-f3b7726b5ad1	Running
-GatherSampleEvidence	sample	HG00337	9f13a06c-9ddb-4df6-8f1d-f303754f4afd	Running
-GatherSampleEvidence	sample	HG00349	16804548-861f-4a62-874e-3ac73adfc4a5	Running
-GatherSampleEvidence	sample	HG00375	8e85f8cf-86ad-40c5-9a9a-979ebc2da839	Running
-GatherSampleEvidence	sample	HG00410	9c0e001d-8601-43a2-95f3-41cc4b475122	Running
-GatherSampleEvidence	sample	HG00457	f6c48d28-3587-40c7-95ed-a0323193b625	Running
+GatherSampleEvidence	sample	NA20764	5783ac5a-c405-4374-bdc8-84559a10a01d	Succeeded
+GatherSampleEvidence	sample	NA20802	4c197412-9430-4ef0-babd-fcad28e189a3	Succeeded
+GatherSampleEvidence	sample	NA20845	89aba914-7c4c-49f1-bee7-377f80beb98e	Succeeded
+GatherSampleEvidence	sample	NA20869	57d3fb03-0125-42a1-b9a9-c2d0a12700ba	Succeeded
+GatherSampleEvidence	sample	NA20895	570536d6-ae4c-433e-82d2-710ba9579146	Succeeded
+GatherSampleEvidence	sample	NA21102	eb3d4f6c-3438-4457-840b-0621f1bbde26	Succeeded
+GatherSampleEvidence	sample	NA21122	cd053045-b785-43fa-9136-e4451eff04a5	Succeeded
+GatherSampleEvidence	sample	NA21133	178b2783-46b1-4d89-b0c2-8e0223d317b6	Succeeded
+EvidenceQC	sample_set	all_samples	bd42d7c4-d9e0-40ee-aaf7-97771c3b85f5	Succeeded
+TrainGCNV	sample_set	all_samples	9339e23b-b803-4a68-af11-3330ddc55703	Succeeded
+GatherBatchEvidence	sample_set	all_samples	5eca9703-ad16-428c-919d-202ad8e0fbd0	Succeeded
+ClusterBatch	sample_set	all_samples	fddc7402-4cac-4fc6-8d84-52adb98f1897	Succeeded
+GenerateBatchMetrics	sample_set	all_samples	e67dc4fc-193c-4025-9735-14d6e3fc526c	Succeeded
+FilterBatchSites	sample_set	all_samples	c81caf73-8a5c-4776-8f2f-be736853b7f6	Succeeded
+FilterBatchSamples	sample_set	all_samples	0c6a5efa-bd60-44c1-91ba-0d101fd1784d	Succeeded
+MergeBatchSites	sample_set_set	all_batches	f5198c75-fa37-4333-9bf0-e4324239a800	Succeeded
+GenotypeBatch	sample_set	all_samples	66baade3-43ef-4a1c-9bed-109e4fabff29	Succeeded
+RegenotypeCNVs	sample_set_set	all_batches	0802c0a4-54b1-4aac-b1b4-ad175bc90c81	Succeeded
 ```
 
 The columns are the workflow ID, the unit of calculation, the calculation target ID, and workflow UUID assigned by Cromwell, from left to right.
@@ -90,7 +95,6 @@ In this step, you are required to prepare a pedigree file (PED format). This can
 ```
 $ bundle exec ruby script/register_pedigree_file.rb <PED_FILE>
 ```
-
 
 ## Dependency
 
