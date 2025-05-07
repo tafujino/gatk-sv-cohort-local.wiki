@@ -8,9 +8,9 @@ $ mysql/mysql_init.sh
 
 By running this, `.my.cnf` is created under the home directory. (NOTE: The file is overwritten if it already exists.)
 
-By default, the data directory is `/data1/${USER}` and the port number is set to 33061. You can modify them by editing `mysql/mysql_params.sh` before running the initialization script.
+By default, the data directory is `/data1/${USER}` and the port number is 33061. You can modify them by editing `mysql/mysql_params.sh` before running the initialization script. We recommend you to use a low-latency filesystem for the database location.
 
-After running the initialization script, you can start MySQL server. [Apptainer instance](https://apptainer.org/docs/user/main/cli/apptainer_instance.html) is used to make container run in background. After running the container, we can start MySQL server inside the container. The following script launches both the container and MySQL server.
+After running the initialization script, you can start MySQL Apptainer container. [Apptainer instance](https://apptainer.org/docs/user/main/cli/apptainer_instance.html) is used to make container run in the background. After running the container, we can start MySQL server inside the container. The following script launches both the container and MySQL server.
 
 ```
 $ mysql/mysql_start.sh
