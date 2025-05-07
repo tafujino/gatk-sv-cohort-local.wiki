@@ -10,9 +10,9 @@ During running the workflows, the tables are updated and the results are added a
 
 ## sample
 
-We need to describe two columns like the following. The first line is the header.
+We need to describe two columns in `sample.tsv` like the following. The first line is the header.
 
-```TSV:sample.tsv
+```sample.tsv
 entity:sample_id        bam_or_cram_file
 HG00096 HG00096.cram
 HG00129 HG00129.cram
