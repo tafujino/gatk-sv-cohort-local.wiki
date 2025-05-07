@@ -79,7 +79,11 @@ After a workflow finishes, the result is written to the TSV files under `workspa
 $ bundle exec ruby script/update_data.rb
 ```
 
-Because workflows from 01 to 20 have dependencies, we need to reflect the previous results to the data files before running the workflows of the next step. In fact, `script/submit_workflow.rb` automatically updates the previous results to the data files before submission. Therefore, you do not basically need to run `script/update_data.rb` manually except for the final step. After running the final `20-AnnotateVcf`, there is no subsequent workflow and you need to manually update the data files by running `script/update_data.rb`.
+Because workflows from 01 to 20 have dependencies, we need to reflect the previous results to the data files before running the workflows of the next step. In fact, `script/submit_workflow.rb` automatically updates the previous results to the data files before a new workflow submission. Therefore, you do not basically need to manually run `script/update_data.rb` except for the final step. After running the final `20-AnnotateVcf`, there is no subsequent workflow and you need to manually update the data files by running `script/update_data.rb`.
+
+## Adding a Pedigree File
+
+
 
 ## Dependency
 
