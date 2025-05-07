@@ -90,7 +90,7 @@ Because workflows from 01 to 20 have dependencies, we need to reflect the previo
 
 After running `02-EvidenceQC`, we manually perform [QC and batching](https://broadinstitute.github.io/gatk-sv/docs/modules/eqc#preliminary-sample-qc).
 
-In this step, you are required to prepare a pedigree file (PED format). This can be registered to the data file by the following.
+At this step, you are required to prepare a pedigree file (PED format). This can be registered to the data file by the following.
 
 ```
 $ bundle exec ruby script/register_pedigree_file.rb <PED_FILE>
