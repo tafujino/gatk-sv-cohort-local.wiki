@@ -6,7 +6,7 @@ $ cd cromwell
 
 The default configuration file for Cromwell is `nig-pg.conf`, tuned for NIG (National Institute of Genetics, Japan) supercomputer environment. You should modify it according to your environment. For example, if you need to run jobs inside a specific Slurm partition or nodes, you have to add `-p` or `--nodelist` options to `sbatch` command. If you need to change the port number of Cromwell server (8000 by default), you can [manually specify the port number](https://cromwell.readthedocs.io/en/latest/Configuring/#server). (In that case, you have to modify the port number in `cromwell/network.json` to the same number.)
 
-Start a Cromwell server by the following script. You should run the Cromwell server in the node running the MySQL server, as they communicate with each other.
+Start a Cromwell server by the following script. You should run the Cromwell server in the same node as the node the MySQL server is running, as they communicate with each other.
 
 ```
 $ ./run_cromwell_server.sh
