@@ -34,7 +34,7 @@ all_samples
 .
 ```
 
-The correspondences between sample_set and its samples are described in `sample_set_membership.tsv`.
+The correspondences between sample set and its member samples are described in `sample_set_membership.tsv`.
 
 ```sample_set_membership.tsv
 membership:sample_set_id  sample
@@ -62,7 +62,7 @@ all_batches
 .
 ```
 
-The correspondences between sample_set_set and its sample_sets are described in `sample_set_set_membership.tsv`.
+The correspondences between sample set set and its member sample sets are described in `sample_set_set_membership.tsv`.
 
 ```sample_set_set_membership.tsv
 membership:sample_set_set_id  sample_set
