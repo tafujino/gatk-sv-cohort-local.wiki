@@ -14,8 +14,8 @@ We need to describe two columns in `sample.tsv` like the following. The first li
 
 ```sample.tsv
 entity:sample_id	bam_or_cram_file
-HG00096				HG00096.cram
-HG00129				HG00129.cram
+HG00096		HG00096.cram
+HG00129		HG00129.cram
 .
 .
 .
