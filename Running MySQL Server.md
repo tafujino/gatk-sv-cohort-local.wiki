@@ -1,0 +1,26 @@
+We use MySQL as a RDBMS for storing Cromwell execution history. Scripts that control MySQL server is placed under `mysql` directory.
+
+Initialize MySQL database using the following command.
+
+```
+$ mysql/mysql_init.sh
+```
+
+By running this, `.my.cnf` is created under the home directory. (NOTE: The file is overwritten if it already exists.)
+
+By default, the data directory is `/data1/${USER}` and the port number is set to 33061. You can modify them by editing `mysql/mysql_params.sh` before running the initialization script.
+
+After running the initialization script, you can start MySQL server. [Apptainer instance](https://apptainer.org/docs/user/main/cli/apptainer_instance.html) is used to make container run in background. After running the container, we can start MySQL server inside the container. The following script launches both the container and MySQL server.
+
+```
+$ mysql/mysql_start.sh
+```
+
+This script keeps running in the foreground. In a real situation, it is recommended to run it under the control of job scheduler (for example, by using `sbatch` in Slurm).
+
+To finish the MySQL server, stop the above script first. The Apptainer instance is still running in the background and you can terminate this by the following.
+
+
+```
+$ mysql/mysql_stop.sh
+```
