@@ -30,15 +30,15 @@ Workflow name:
     -f, --force-resubmit
 ```
 
-To run a workflow, you should specify the workflow name as an arugment. For example, if you want to run `01-GatherSampleEvidence`, run the following.
+To run a workflow, you should specify the workflow name as an argument. For example, if you want to run `01-GatherSampleEvidence`, run the following.
 
 ```
 $ bundle exec ruby script/submit_workflow.rb 01-GatherSampleEvidence
 ```
 
-You run the workflows in order, from 01 to 20. (NOTE: you need a manual QC after `02-EvidenceQC` as explained later.)
+Workflows need to be executed in order, from 01 to 20. (NOTE: you need a manual QC after `02-EvidenceQC` as explained later.)
 
-The status of the workflows are monitored by the following.
+The status of the workflows can be monitored by the following.
 
 ```
 $ bundle exec ruby script/workflow_status.rb
@@ -63,9 +63,9 @@ GatherSampleEvidence	sample	HG00410	9c0e001d-8601-43a2-95f3-41cc4b475122	Running
 GatherSampleEvidence	sample	HG00457	f6c48d28-3587-40c7-95ed-a0323193b625	Running
 ```
 
-The columns are the workflow ID, the unit of calculation, the target ID of calculation, and workflow UUID assigned by Cromwell, from left to right.
+The columns are the workflow ID, the unit of calculation, the calculation target ID, and workflow UUID assigned by Cromwell, from left to right.
 
-If you submit the same workflow for the same target more than once (for example, to retry failed calculations), the result from the last submission is used in the subsequent workflows. In such a case, only the last submission is shown in the output of this script.
+Sometimes, the same workflow for the same target is submitted more than once (for example, to retry failed calculations). In such a case the result from the last submission is employed in the subsequent workflows and only the last submission is shown in the output of this script.
 
 After a workflow finishes, the result is written to the TSV files under `workspace/data` by running the following script.
 
