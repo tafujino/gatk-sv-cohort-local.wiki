@@ -21,7 +21,7 @@ HG00129           HG00129.cram
 .
 ```
 
-## sample_set
+## sample set
 
 The sample set IDs are described in `sample_set_entity.tsv`.
 
@@ -50,7 +50,7 @@ all_samples               NA18956
 .
 ```
 
-## sample_set_set
+## sample set set
 
 In a similar fashion, sample set set IDs are described in `sample_set_set_entity.tsv`.
 
