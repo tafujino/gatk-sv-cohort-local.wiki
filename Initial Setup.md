@@ -61,7 +61,7 @@ We suppose you to use Apptainer as a container platform. It is highly recommende
 Build Apptainer images from Docker image paths described in `workspace/data/dockers.json`.
 
 ```
-$ cromwell/build_apptainer_images.sh
+$ script/build_apptainer_images.sh
 ```
 
 Here, MELT image is excluded from the build target (because it is not required from the current version of GATK-SV and not downloadable due to the permission).
