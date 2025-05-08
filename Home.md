@@ -6,7 +6,7 @@ This repository `gatk-sv-local-cohort-workspace` provides utility tools for runn
 
 ## Table of Conents
 
-* [[Initial setup]]
+* [[Initial Setup]]
 * [[Running MySQL Server]]
 * [[Running Cromwell Server]]
 * [[Describing Data]]
